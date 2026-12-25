@@ -7,11 +7,6 @@
 
 Mudra Mirror recognises six single-hand Bharatanatyam mudras live on a webcam: Pataka, Mushti, Shikhara, Suchi, Mrigashirsha, and Alapadma. MediaPipe HandLandmarker extracts 21 landmarks, normalised to the wrist, scaled by palm size, and mirrored for left hands. A small PyTorch MLP classifies each pose with frame smoothing and an Unknown confidence threshold.
 
-## Demo
-
-![Mudra Mirror Demo](demo.gif)  
-*(Placeholder: replace `demo.gif` with a recorded GIF of the live webcam app.)*
-
 ## Tools Used
 
 - **Python** 3.14.8
